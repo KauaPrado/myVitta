@@ -1,4 +1,4 @@
-# MyVitta API 🏥
+# MyVitta API
 
 O **MyVitta** é uma API REST moderna de Gestão Clínica e Prontuário Digital desenvolvida com **Java 21** e **Spring Boot**. O projeto foi projetado com uma arquitetura híbrida de persistência e integração assíncrona orientada a eventos para garantir robustez, alto desempenho e flexibilidade.
 
